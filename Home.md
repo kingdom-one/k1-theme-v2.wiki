@@ -12,10 +12,10 @@ $args = array(
   'id'          => 'string', // for css id; not in ACF
   'class'       => 'the-plan', // for css class; not in ACF
   'headline'    => 'string',
-  'subheadline' => 'Our Tools, Training & Talent deliver the expertise you need to develop a healthy ministry. ',
+  'subheadline' => 'string',
   'cta'         => array(
-    'text' => 'Get Started',
-    'link' => '/get-started',
+    'text' => 'string',
+    'link' => 'url',
   ),
   'row_2'       => 'string', // ACF WYSIWYG area
 );
